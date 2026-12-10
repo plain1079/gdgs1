@@ -1,0 +1,477 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.page {
+    width: 100%;
+    height: 100vh;
+}
+
+@font-face {
+    font-family: 'Jalnan';
+    src: url('./font/JalnanGothic/JalnanGothic.otf');
+    /* font-weight: 300; */
+}
+@font-face {
+    font-family: 'chungju';
+    src: url('./font/ChungjuKimSaeng.ttf');
+    /* font-weight: 300; */
+}
+@font-face {
+    font-family: 'cococho';
+    src: url('./font/Griun_Cocochoitoon-Rg.ttf');
+    /* font-weight: 300; */
+}
+
+
+.gdgs {
+    width: 100%;
+}
+.contant {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #FFD52C ;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* page 1 */
+.page1 {
+    font-family: 'Jalnan';
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 110px;
+    margin-bottom: 20px;
+}
+
+.signimg {
+    width: 70%;
+}
+.signimg img {
+    width: 100%;
+}
+.nameline {
+    background-color: #0C0C0C;
+    color: white;
+    display: flex;
+    margin-top: 80px;
+    width: 100%;
+    justify-content: flex-end;
+    position: relative;
+    padding-top: 20px;
+}
+.t_img1 {
+    font-family: 'chungju' !important ;
+    width: 42%;
+    position: absolute;
+    right: 56%;
+    bottom: -110px;
+    transform: rotate(4deg);
+}
+.t_img1 img {
+    width: 100%;
+    display: block;
+}
+.nameline div:last-child {
+    margin-right: 40px;
+}
+
+
+/* page 2 */
+
+.page2 {
+    width: 100%;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+.box1 {
+    width: 100%;
+    background-color: #002DE0 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.box2 {
+    width: 100%;
+    background-color: #FFD52C;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.box3 {
+    width: 100%;
+    background-color: #002DE0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+}
+.box4 {
+    width: 100%;
+
+    display: flex;
+    font-family: 'Jalnan';
+    justify-content: space-between;
+    font-size: 55px;
+    padding: 30px 50px;
+    box-sizing: border-box;
+    align-items: center;
+    text-align: center;
+    line-height: 1.2;
+}
+.box5 {
+    width: 100%;
+    background-color: #002DE0;
+    font-family: 'Jalnan';
+    color: white;
+
+    display: flex;
+    margin-top: 10px;
+    justify-content: flex-start;
+    position: relative;
+    padding: 40px 0;
+}
+.name_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.nb1, .nb2, .nb3 {
+    width: 285px;
+    height: 285px;
+    background: #ffda24;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.s {
+    font-size: 160px;
+    font-weight: bold;
+    color: black;
+    font-family: 'Jalnan';
+    margin-top: 40px;
+}
+
+/* 아래쪽 설명 */
+.sub_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-size: 120px;
+    font-weight: 500;
+    line-height: 1.2;
+    font-family: 'Jalnan';
+}
+
+
+.b_img {
+    width: 33%;
+    position: absolute;
+    left: 65%;
+    bottom: -30px;
+    transform: rotate(4deg);
+}
+.b_img img {
+    width: 100%;
+    display: block;
+}
+.box5 div:first-child {
+    margin-left: 40px;
+    margin-top: 10px;
+    font-size: 67px;
+}
+
+/* page3 */
+/* 전체 영역 */
+.page3 {
+    display: flex;
+    flex-direction: column;
+    gap: 250px;
+    
+    background-color: #FD170F ;
+    color: white;
+    font-family: "Jalnan";
+    font-size: 110px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* 각 페이지 박스 */
+.page_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.page_box:last-child {
+    justify-content: flex-end !important;
+}
+
+/* 제목 한 글자씩 세로 정렬 */
+.intro_f {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 500;
+    line-height: 1.2;
+}
+
+/* 이미지 겹치기 */
+.intro_img {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 이미지 공통 */
+.it_img,
+.i_img {
+    position: absolute;
+}
+
+.itimg1,.iimg1 {
+    right: 50px;
+    top: -200px;
+}
+.itimg2,.iimg2 {
+    right: 310px;
+    top: -100px;
+}
+
+/* 이미지 크기 조절 */
+.it_img img {
+    width: 630px;
+    height: auto;
+}
+.iimg1 img {
+    right: 180px;
+    top: 125px;
+    transform: rotate(7deg);
+}
+.iimg2 img {
+    right: 190px;
+    top: 140px;
+    transform: rotate(-6deg);
+}
+
+.i_img img {
+    width: 240px;
+    height: auto;
+    position: absolute;
+}
+
+/* 이미지 겹치는 위치 */
+.it_img {
+    z-index: 1;
+}
+
+.i_img {
+    z-index: 2;
+}
+
+
+
+/* page 4 */
+.page4 {
+    width: 100%;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    color: white;
+}
+.p_box1 {
+    width: 100%;
+    background-color: #0A0A0A  ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.p_box2 {
+    width: 100%;
+    background-color: #1EFF0A ;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.p_box3 {
+    width: 100%;
+    background-color: #0A0A0A ;
+
+    padding: 100px 0;
+    box-sizing: border-box;
+}
+
+.p_feature {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pf_big {
+    position: relative;
+    width: 100%;
+}
+.pf_img1,
+.pf_img2 {
+    position: absolute;
+}
+.pf_img1 {
+    left: 50px;
+    top: -70px;
+    width: 800px;
+    height: 400px;
+}
+
+.pf_img2 {
+    width: 1000px;
+    left: -30px;
+    top: 30px;
+}
+
+/* 별들 */
+.pf_star {
+    position: relative;
+    width: 100%;
+}
+.star1,
+.star2,
+.star3,
+.star4 {
+    position: absolute;
+}
+.star1 {
+    width: 150px;
+    left: -370px;
+    top: -70px;
+    transform: rotate(45deg);
+}
+.star2 {
+    width: 170px;
+    right: 50px;
+    top: 460px;
+    transform: rotate(75deg);
+}
+.star3 {
+    width: 100px;
+    right: 120px;
+    top: 0px;
+    transform: rotate(75deg);
+}
+.star4 {
+    width: 70px;
+    left: -390px;
+    top: 350px;
+    transform: rotate(45deg);
+}
+
+
+.p_introbox {
+    margin-top: 400px;
+}
+
+/* 글자 */
+.p_introbox {
+    font-family: 'cococho';
+    display: flex;
+    gap: 40px;
+
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.pi1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.pi2,
+.pi3 {
+    font-size: 38px;
+}
+
+/* page5 */
+.page5 {
+    width: 100%;
+    font-family: 'Jalnan';
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+
+.prize_box {
+    width: 100%;
+    position: relative;
+}
+.prize_img1,
+.prize_img2,
+.prize_img3 {
+    position: absolute;
+    width: 33%;
+}
+
+.prize_img1 {
+    left: 20px;
+    top: 90px;
+}
+.prize_img2 {
+    left: 335px;
+    top: -20px;
+}
+.prize_img3 {
+    right: 20px;
+    top: 90px;
+}
+
+
+
+.page_prize {
+    margin-top: 560px;
+    background-color: #0C0C0C;
+    color: white;
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    position: relative;
+    padding-top: 20px;
+    font-size: 110px;
+}
+.pp_img {
+    width: 42%;
+    position: absolute;
+    right: 56%;
+    bottom: -110px;
+    transform: rotate(4deg);
+}
+.pp_img img {
+    width: 100%;
+    display: block;
+}
+.page_prize div:last-child {
+    margin-right: 40px;
+}
+
+.page5_text1 {
+    font-size: 100px;
+    margin: 180px 0;
+    text-align: center;
+}
+.page5_text2 {
+    font-size: 18px;
+    text-align: center;
+}
